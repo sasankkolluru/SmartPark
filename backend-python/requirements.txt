@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+qrcode[pil]
+Pillow
+
+# ML / Data
+numpy
+pandas
+scikit-learn
+joblib
+
+# OCR + Vision
+easyocr
+opencv-python-headless
